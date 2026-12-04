@@ -34,7 +34,7 @@ GitHub 的 `/releases/latest` 目前指向的不是最新版本，所以没有�
 | `assets/js/motion.js` | 滚动进入、悬浮下载条 |
 | `assets/fonts/` | 自托管字体和许可文本 |
 | `assets/logos/` | 平台图标，取自产品仓库 |
-| `assets/screenshot.png` | 产品首页截图，取自产品仓库 |
+| `assets/screenshot.png` | macOS 客户端首页截图，使用测试项目和测试会话 |
 | `tools/subset-fonts.py` | 重新生成中文字体子集 |
 
 ## 改文案后重新生成字体子集
@@ -53,4 +53,5 @@ python3 tools/subset-fonts.py
 ## 素材来源与许可
 
 - 字体：Geist、Noto Serif SC、Noto Sans SC，均为 SIL Open Font License 1.1，许可文本在 `assets/fonts/`。
-- 平台图标和产品截图：取自产品仓库，仅用于识别已接入的服务和展示产品界面。商标及图形权利归各品牌所有。
+- 平台图标取自产品仓库，仅用于识别已接入的服务。商标及图形权利归各品牌所有。
+- 产品截图截取自 macOS 客户端，用于展示产品界面。
