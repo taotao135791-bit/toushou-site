@@ -58,6 +58,15 @@
 
 /* ---------- 产品窗口 ---------- */
 
+.head--product {
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.head--product .section__lead {
+  max-width: none;
+  text-wrap: balance;
+}
+
 .window {
   margin: 0;
 }
